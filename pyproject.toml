@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pausct"
+version = "0.0.0.dev0"
+description = "Acoustic forward modeling and matched gradients for PACT and USCT"
+readme = "README.md"
+license = "LGPL-3.0-only"
+license-files = ["LICENSE", "COPYING", "NOTICE"]
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "numpy==1.26.4",
+    "scipy==1.17.1",
+    "jax==0.4.38",
+    "equinox==0.11.12",
+]
+
+[project.optional-dependencies]
+cuda12 = ["jax[cuda12]==0.4.38"]
+examples = ["jupyterlab", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pausct", "pausct.*"]
+namespaces = true
+
+[tool.setuptools.package-data]
+"pausct._fft" = ["_cufft.cc"]

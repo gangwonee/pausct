@@ -1,0 +1,30 @@
+PAUSCT is licensed under the GNU Lesser General Public License, version 3
+only (LGPL-3.0-only). LICENSE contains the LGPL v3 text; COPYING contains
+the GPL v3 terms incorporated by the LGPL.
+
+Code origins
+
+Selected domain, field, and medium representations were initially adapted
+from j-Wave and JaxDF. The PML profile was adapted from j-Wave. These
+components were subsequently modified for PAUSCT; the modifications are
+identified in this distribution as of 2026-10-20.
+
+j-Wave: https://github.com/ucl-bug/jwave
+JaxDF: https://github.com/ucl-bug/jaxdf
+
+The original authors retain copyright in their respective contributions.
+The upstream LGPL notices apply to the adapted material. The original
+j-Wave source notice states:
+
+    j-Wave is free software: you can redistribute it and/or
+    modify it under the terms of the GNU Lesser General Public
+    License as published by the Free Software Foundation, either
+    version 3 of the License, or (at your option) any later version.
+
+    j-Wave is distributed in the hope that it will be useful, but
+    WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+    Lesser General Public License for more details.
+
+    You should have received a copy of the GNU Lesser General Public
+    License along with j-Wave. If not, see <https://www.gnu.org/licenses/>.
