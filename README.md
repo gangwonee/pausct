@@ -55,6 +55,22 @@ Try the [small PACT simulation](docs/03_WaveSimulation.md#first-pact-run) to che
 | [3D USCT and PACT reconstruction](Examples/Section5/README.md) | USCT sound-speed estimation followed by PACT initial-pressure reconstruction. |
 | [k-Wave comparison](Examples/kWaveComparison/README.md) | Scripts to compare PACT and USCT pressure traces. |
 
+## Citation
+
+If you use PAUSCT, please cite the preprint. [arXiv:2611.39080](https://arxiv.org/abs/2611.39080)
+
+```bibtex
+@misc{jeong2026pausct,
+  title = {{PAUSCT}: A Discrete-Adjoint Framework for Iterative Full-Wave Image Reconstruction in Ultrasound and Photoacoustic Computed Tomography},
+  author = {Jeong, Gangwon and Anastasio, Mark A.},
+  year = {2026},
+  eprint = {2611.39080},
+  archivePrefix = {arXiv},
+  primaryClass = {physics.med-ph},
+  url = {https://arxiv.org/abs/2611.39080}
+}
+```
+
 ## Acknowledgments
 
 Early in development, we adapted parts of the domain, field, and medium representations from j-Wave and JaxDF. We later reworked those parts for PAUSCT. [j-Wave](https://github.com/ucl-bug/jwave) · [JaxDF](https://github.com/ucl-bug/jaxdf) · [Code origins](NOTICE)

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: If you use PAUSCT, please cite the preprint.
+title: PAUSCT
+type: software
+authors:
+  - given-names: Gangwon
+    family-names: Jeong
+repository-code: https://github.com/gangwonee/pausct
+license: LGPL-3.0-only
+preferred-citation:
+  type: article
+  title: "PAUSCT: A Discrete-Adjoint Framework for Iterative Full-Wave Image Reconstruction in Ultrasound and Photoacoustic Computed Tomography"
+  authors:
+    - given-names: Gangwon
+      family-names: Jeong
+    - given-names: Mark A.
+      family-names: Anastasio
+  journal: arXiv
+  year: 2026
+  status: preprint
+  url: https://arxiv.org/abs/2611.39080
