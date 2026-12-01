@@ -73,7 +73,7 @@ If you use PAUSCT, please cite the preprint. [arXiv:2611.39080](https://arxiv.or
 
 ## Acknowledgments
 
-Early in development, we adapted parts of the domain, field, and medium representations from j-Wave and JaxDF. We later reworked those parts for PAUSCT. [j-Wave](https://github.com/ucl-bug/jwave) · [JaxDF](https://github.com/ucl-bug/jaxdf) · [Code origins](NOTICE)
+Early PAUSCT development drew on j-Wave and JaxDF. [Code origins](NOTICE)
 
 We thank the k-Wave developers for the toolbox and example scripts, which we used as references when developing and testing the forward solver. [k-Wave](https://www.k-wave.org/)
 

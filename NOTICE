@@ -1,20 +1,18 @@
-PAUSCT is licensed under the GNU Lesser General Public License, version 3
-only (LGPL-3.0-only). LICENSE contains the LGPL v3 text; COPYING contains
-the GPL v3 terms incorporated by the LGPL.
+PAUSCT is licensed under LGPL-3.0-only. See LICENSE and COPYING.
 
 Code origins
 
-Selected domain, field, and medium representations were initially adapted
-from j-Wave and JaxDF. The PML profile was adapted from j-Wave. These
-components were subsequently modified for PAUSCT; the modifications are
-identified in this distribution as of 2026-10-20.
+The early domain, field, and medium design drew on j-Wave and JaxDF.
+In pausct/common/pml.py, the time-domain PML is adapted from j-Wave
+for per-axis widths and grid spacings. The modified implementation
+appears in the PAUSCT source dated 2026-10-18.
 
-j-Wave: https://github.com/ucl-bug/jwave
-JaxDF: https://github.com/ucl-bug/jaxdf
+j-Wave PML (https://github.com/ucl-bug/jwave/blob/0.2.0/jwave/acoustics/pml.py)
+JaxDF (https://github.com/ucl-bug/jaxdf)
 
-The original authors retain copyright in their respective contributions.
-The upstream LGPL notices apply to the adapted material. The original
-j-Wave source notice states:
+Upstream copyright and license notices apply to the adapted code.
+
+j-Wave source notice
 
     j-Wave is free software: you can redistribute it and/or
     modify it under the terms of the GNU Lesser General Public
