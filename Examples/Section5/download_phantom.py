@@ -1,5 +1,4 @@
 import tarfile
-from getpass import getpass
 from http.client import HTTPException
 from os import environ, link
 from pathlib import Path
@@ -9,6 +8,7 @@ from urllib.error import HTTPError
 from urllib.parse import parse_qsl, urlencode, urlsplit
 from urllib.request import HTTPCookieProcessor, build_opener
 
+ZENODO_RECORD_URL = "https://zenodo.org/records/24636106"
 ARCHIVE = "phantom3d.tar.gz"
 PHANTOM_FILES = ("med.npz", "p0.npz")
 
@@ -65,11 +65,9 @@ def main():
     link_file = inputs / "phantom_url.txt"
     if not url and link_file.is_file():
         url = link_file.read_text(encoding="utf-8").strip()
-    if not url:
-        url = getpass("Phantom download link: ").strip()
     print("Downloading phantom inputs...", flush=True)
     try:
-        download_phantom(url, inputs)
+        download_phantom(url or ZENODO_RECORD_URL, inputs)
     except HTTPError as error:
         raise SystemExit(f"Phantom download failed (HTTP {error.code}). Check the link's access.") from None
     except (HTTPException, OSError, tarfile.TarError, ValueError):

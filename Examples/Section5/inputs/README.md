@@ -2,13 +2,13 @@
 
 ## Phantom
 
-`phantom3d.tar.gz` (392 MiB) contains `med.npz` and `p0.npz`. The extracted files take about 2.4 GiB. Run the downloader from the repository root.
+`phantom3d.tar.gz` (392 MiB) contains `med.npz` and `p0.npz`. The extracted files take about 2.4 GiB. Run the downloader from the repository root. [Zenodo dataset](https://doi.org/10.5281/zenodo.24636106)
 
 ```bash
 python Examples/Section5/download_phantom.py
 ```
 
-Enter the Zenodo link at the prompt or set `PAUSCT_PHANTOM_URL` before running the command. The downloader can also read a link from `phantom_url.txt` in this directory. If you have the archive, extract the two NPZ files here.
+The downloader uses the public Zenodo record. To use another URL, set `PAUSCT_PHANTOM_URL` or save it in `phantom_url.txt` in this directory. If you have the archive, extract the two NPZ files here.
 
 The maps use a `(720, 720, 400)` grid with 0.3-mm spacing. `med.npz` contains `vp` [m/s], `den` [kg/m³], `aa` [dB MHz⁻ᵞ cm⁻¹], and scalar `y`. `p0.npz` contains rescaled initial pressure [Pa] under the `p0` key.
 
