@@ -81,7 +81,7 @@ If you use PAUSCT, please cite the preprint. [arXiv:2611.39080](https://arxiv.or
   year = {2026},
   version = {v0.1.0},
   doi = {10.5281/zenodo.24826940},
-  url = {https://github.com/gangwonee/pausct/releases/tag/v0.1.0}
+  url = {https://github.com/gangwonee/pausct}
 }
 ```
 
