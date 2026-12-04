@@ -79,8 +79,7 @@ If you use PAUSCT, please cite the preprint. [arXiv:2611.39080](https://arxiv.or
   title = {{PAUSCT}},
   author = {Jeong, Gangwon and Anastasio, Mark},
   year = {2026},
-  version = {v0.1.0},
-  doi = {10.5281/zenodo.24826940},
+  doi = {10.5281/zenodo.24826939},
   url = {https://github.com/gangwonee/pausct}
 }
 ```
