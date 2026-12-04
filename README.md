@@ -72,7 +72,7 @@ If you use PAUSCT, please cite the preprint. [arXiv:2611.39080](https://arxiv.or
 }
 ```
 
-For the software, cite the version you used. [PAUSCT v0.1.0](https://github.com/gangwonee/pausct/releases/tag/v0.1.0)
+For the software, cite the version you used. [PAUSCT v0.1.0](https://doi.org/10.5281/zenodo.24826940)
 
 ## Acknowledgments
 
