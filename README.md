@@ -67,9 +67,12 @@ If you use PAUSCT, please cite the preprint. [arXiv:2611.39080](https://arxiv.or
   eprint = {2611.39080},
   archivePrefix = {arXiv},
   primaryClass = {physics.med-ph},
+  doi = {10.48550/arXiv.2611.39080},
   url = {https://arxiv.org/abs/2611.39080}
 }
 ```
+
+For the software, cite the version you used. [PAUSCT v0.1.0](https://github.com/gangwonee/pausct/releases/tag/v0.1.0)
 
 ## Acknowledgments
 

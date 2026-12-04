@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pausct"
-version = "0.0.0.dev0"
+version = "0.1.0"
 description = "Acoustic forward modeling and matched gradients for PACT and USCT"
 readme = "README.md"
 license = "LGPL-3.0-only"
