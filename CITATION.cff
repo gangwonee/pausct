@@ -5,6 +5,8 @@ type: software
 authors:
   - given-names: Gangwon
     family-names: Jeong
+  - given-names: Mark
+    family-names: Anastasio
 repository-code: https://github.com/gangwonee/pausct
 license: LGPL-3.0-only
 version: "0.1.0"

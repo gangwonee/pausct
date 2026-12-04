@@ -72,7 +72,19 @@ If you use PAUSCT, please cite the preprint. [arXiv:2611.39080](https://arxiv.or
 }
 ```
 
-For the software, cite the version you used. [PAUSCT v0.1.0](https://doi.org/10.5281/zenodo.24826940)
+**Software**
+
+```bibtex
+@software{jeong2026pausctsoftware,
+  title = {{PAUSCT}},
+  author = {Jeong, Gangwon and Anastasio, Mark},
+  year = {2026},
+  version = {v0.1.0},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.24826940},
+  url = {https://doi.org/10.5281/zenodo.24826940}
+}
+```
 
 ## Acknowledgments
 
